@@ -1,0 +1,39 @@
+body {
+  background-color: rgb(230, 114, 47);
+  font-family: "Courier New", Courier, monospace;
+  padding: 15px;
+}
+.head {
+  color: darkblue;
+}
+
+p {
+  color: white;
+}
+
+#bglime {
+  background-color: antiquewhite;
+}
+
+#bglime span {
+  color: red;
+}
+
+#para {
+  color: green;
+}
+
+#para span {
+  color: black;
+  font-size: 30px;
+}
+
+li:first-child a {
+  color: black;
+  background-color: yellow;
+}
+
+li:last-child a {
+  color: white;
+  background-color: blue;
+}
